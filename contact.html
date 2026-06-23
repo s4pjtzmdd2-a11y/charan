@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | TechFix Pro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#0f172a;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#38bdf8;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    text-align:center;
+    padding:100px 8%;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+/* Section */
+.section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#0f172a;
+    margin-bottom:50px;
+}
+
+/* Contact Cards */
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.contact-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+}
+
+.contact-icon{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.contact-card h3{
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+.contact-card p{
+    color:#64748b;
+}
+
+/* Form Section */
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:40px;
+}
+
+.contact-form{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #dbeafe;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.input-group textarea{
+    resize:none;
+    height:150px;
+}
+
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+.business-hours{
+    background:#0f172a;
+    color:white;
+    padding:40px;
+    border-radius:20px;
+}
+
+.business-hours h3{
+    margin-bottom:20px;
+}
+
+.business-hours p{
+    margin:12px 0;
+    color:#cbd5e1;
+}
+
+/* Map */
+.map-box{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.map-box iframe{
+    width:100%;
+    height:400px;
+    border:0;
+}
+
+/* Emergency */
+.emergency{
+    background:#e0f2fe;
+    text-align:center;
+    padding:80px 8%;
+}
+
+.emergency h2{
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.emergency p{
+    color:#64748b;
+    margin-bottom:25px;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    color:#94a3b8;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+
+.contact-wrapper{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechFix<span>Pro</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Contact Us</h1>
+
+    <p>
+        Need help with your PC, Laptop, or Printer?
+        Get in touch with our expert technicians today.
+    </p>
+</section>
+
+<section class="section">
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Phone</h3>
+            <p>+91 8699407585</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h3>Email</h3>
+            <p>charandeeps882@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Address</h3>
+            <p>Ludhiana,Punjab</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p>Available for Quick Support</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="contact-wrapper">
+
+        <div class="contact-form">
+
+            <h2 style="margin-bottom:25px;">Send Us a Message</h2>
+
+            <form>
+
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="tel" placeholder="Phone Number">
+                </div>
+
+                <div class="input-group">
+                    <textarea placeholder="Describe Your Issue"></textarea>
+                </div>
+
+                <button class="btn" type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="business-hours">
+
+            <h3>Business Hours</h3>
+
+            <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+            <p>Saturday: 10:00 AM - 5:00 PM</p>
+            <p>Sunday: Emergency Support Only</p>
+
+            <hr style="margin:25px 0;border-color:#334155;">
+
+            <h3>Repair Services</h3>
+
+            <p>✓ Desktop Repair</p>
+            <p>✓ Laptop Repair</p>
+            <p>✓ Printer Repair</p>
+            <p>✓ Data Recovery</p>
+            <p>✓ Network Setup</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2 class="section-title">Find Us</h2>
+
+    <div class="map-box">
+
+        <!-- Replace with your Google Maps embed code -->
+        <iframe
+        src="https://maps.google.com/maps?q=New%20Delhi&t=&z=13&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+
+    </div>
+
+</section>
+
+<section class="emergency">
+
+    <h2>Need Urgent Technical Support?</h2>
+
+    <p>
+        Contact our team for priority repair assistance and
+        emergency troubleshooting services.
+    </p>
+
+    <a href="tel:+919876543210" class="btn">
+        Call Now
+    </a>
+
+</section>
+
+<footer>
+    © 2026 TechFixPro. All Rights Reserved.
+</footer>
+
+</body>
+</html>

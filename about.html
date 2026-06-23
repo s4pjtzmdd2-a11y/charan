@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | TechFix Pro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#0f172a;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#38bdf8;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    text-align:center;
+    padding:120px 8%;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:750px;
+    margin:auto;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+/* Sections */
+.section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#0f172a;
+    margin-bottom:50px;
+}
+
+/* Story */
+.story{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.story-image{
+    background:#e0f2fe;
+    height:350px;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:120px;
+}
+
+.story-text h2{
+    color:#0f172a;
+    margin-bottom:20px;
+}
+
+.story-text p{
+    color:#64748b;
+    margin-bottom:15px;
+}
+
+/* Stats */
+.stats{
+    background:#0f172a;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat h3{
+    font-size:48px;
+    color:#38bdf8;
+}
+
+.stat p{
+    color:#cbd5e1;
+}
+
+/* Values */
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.value-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.value-card:hover{
+    transform:translateY(-8px);
+}
+
+.value-icon{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.value-card h3{
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.value-card p{
+    color:#64748b;
+}
+
+/* Team */
+.team{
+    background:#e0f2fe;
+}
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.member{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.avatar{
+    height:220px;
+    background:#cbd5e1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:80px;
+}
+
+.member-info{
+    padding:25px;
+}
+
+.member-info h3{
+    color:#0f172a;
+    margin-bottom:5px;
+}
+
+.member-info p{
+    color:#64748b;
+}
+
+/* CTA */
+.cta{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:100px 8%;
+}
+
+.cta h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 32px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    color:#94a3b8;
+    text-align:center;
+    padding:25px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+
+.story{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechFix<span>Pro</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>About TechFix Pro</h1>
+
+    <p>
+        Delivering trusted computer, laptop, and printer repair
+        solutions with professional expertise, fast turnaround,
+        and customer-first service.
+    </p>
+</section>
+
+<section class="section">
+    <div class="story">
+
+        <div class="story-image">
+            🔧💻
+        </div>
+
+        <div class="story-text">
+            <h2>Our Story</h2>
+
+            <p>
+                TechFix Pro was founded with one goal:
+                providing reliable and affordable repair services
+                for homes, students, and businesses.
+            </p>
+
+            <p>
+                From simple software issues to complex hardware
+                repairs, our technicians handle every job with
+                precision and professionalism.
+            </p>
+
+            <p>
+                Over the years, we've helped thousands of customers
+                restore and optimize their devices while building
+                a reputation for quality and trust.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section stats">
+
+    <div class="stats-grid">
+
+        <div class="stat">
+            <h3>5000+</h3>
+            <p>Devices Repaired</p>
+        </div>
+
+        <div class="stat">
+            <h3>10+</h3>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="stat">
+            <h3>98%</h3>
+            <p>Customer Satisfaction</p>
+        </div>
+
+        <div class="stat">
+            <h3>24/7</h3>
+            <p>Support Available</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+    <h2 class="section-title">Our Core Values</h2>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+            <div class="value-icon">⚡</div>
+            <h3>Fast Service</h3>
+            <p>Quick diagnostics and efficient repairs to minimize downtime.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon">🛡️</div>
+            <h3>Quality Work</h3>
+            <p>Every repair is completed using best practices and quality parts.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Customer First</h3>
+            <p>Transparent communication and honest pricing on every service.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section team">
+    <h2 class="section-title">Meet Our Experts</h2>
+
+    <div class="team-grid">
+
+        <div class="member">
+            <div class="avatar">👨‍💻</div>
+            <div class="member-info">
+                <h3>John Smith</h3>
+                <p>Senior Hardware Engineer</p>
+            </div>
+        </div>
+
+        <div class="member">
+            <div class="avatar">👨‍🔧</div>
+            <div class="member-info">
+                <h3>Michael Brown</h3>
+                <p>Laptop Repair Specialist</p>
+            </div>
+        </div>
+
+        <div class="member">
+            <div class="avatar">👩‍💻</div>
+            <div class="member-info">
+                <h3>Sarah Wilson</h3>
+                <p>Technical Support Expert</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Trusted Repairs. Proven Results.</h2>
+
+    <p>
+        Whether it's a PC, laptop, or printer issue,
+        our team is ready to help you get back up and running.
+    </p>
+
+    <a href="contact.html" class="btn">Contact Us Today</a>
+</section>
+
+<footer>
+    © 2026 TechFixPro. All Rights Reserved.
+</footer>
+
+</body>
+</html>
